@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Video Animator",
+  "description": "Animate unlimited 30-second videos with sound using the Gemini API. Simply enter a prompt and watch your ideas come to life in vibrant video.",
+  "requestFramePermissions": []
+}
